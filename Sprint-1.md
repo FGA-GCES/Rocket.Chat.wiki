@@ -7,4 +7,4 @@ Nossa equipe estava tendo dificuldades para configurar o ambiente de desenvolvim
 
 | Número da Issue  | Issue | Responsável | Status |
 | -------- | -------- | -------- | ------- |
-|  |  |  |  |
+| #22556 | [IMPROVE] Quote Padding | Dâmaso Júnio | PR Aberto |
