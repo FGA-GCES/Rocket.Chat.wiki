@@ -1,0 +1,6 @@
+# Sprint 1
+
+**Data de início:** 29/07/2021<br>
+**Data de término:** 12/08/2021
+
+Nossa equipe estava tendo dificuldades para configurar o ambiente de desenvolvimento para dar início às contribuições, prontamente nosso Meta Coach, Djorkaeff Alexandre, se disponibilizou para realizar um workshop onde resolveríamos tal questão. Fizemos uma chamada e configuramos o ambiente.
