@@ -1,7 +1,6 @@
 Wiki relativa à documentação do fork do projeto Rocket.Chat, por alunos da disciplina GCES - FGA.
 
 # Equipe<h1>
-
 Nome                  | Matrícula | Usuário Github
 ----------------------|-----------|--------------------
 Dâmaso Junio          |           | jbisinotti 
