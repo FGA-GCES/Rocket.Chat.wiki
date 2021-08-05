@@ -1,5 +1,3 @@
-# Sprint 1
-
 **Data de início:** 29/07/2021<br>
 **Data de término:** 12/08/2021
 
