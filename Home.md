@@ -1,4 +1,4 @@
-Wiki relativa à documentação do fork do projeto Rocket.Chat, por alunos da disciplina GCES - FGA.
+Wiki dedicada à documentação do fork do projeto Rocket.Chat, por alunos da disciplina GCES - FGA.
 
 ## Integrantes
 Nome                  | Matrícula | Usuário Github
