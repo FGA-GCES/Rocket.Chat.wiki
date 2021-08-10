@@ -8,3 +8,4 @@ Nossa equipe estava tendo dificuldades para configurar o ambiente de desenvolvim
 | Número da Issue  | Issue | Responsável | Status |
 | -------- | -------- | -------- | ------- |
 | #22556 | [IMPROVE] Quote Padding | Dâmaso Júnio | PR Aberto |
+| #22732 | Paragraph split not supported in picture description on web client | João Victor Bisinotti | Fazendo |
