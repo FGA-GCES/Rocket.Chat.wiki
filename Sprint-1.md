@@ -8,4 +8,4 @@ Nossa equipe estava tendo dificuldades para configurar o ambiente de desenvolvim
 | Número da Issue  | Issue | Responsável | Status |
 | -------- | -------- | -------- | ------- |
 | #22556 | [IMPROVE] Quote Padding | Dâmaso Júnio | PR Aberto |
-| #22894 | Hint text under the "Read Only" option is not consistent with user's choice in the ”Create Channel“ dialog | João Victor Bisinotti | Fazendo |
+| #22894 | Paragraph split not supported in picture description on web client | João Victor Bisinotti | Fazendo |
