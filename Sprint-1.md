@@ -1,11 +1,14 @@
+# Rocket.Chat
+
 **Data de início:** 29/07/2021<br>
 **Data de término:** 12/08/2021
 
-Nossa equipe estava tendo dificuldades para configurar o ambiente de desenvolvimento para dar início às contribuições, prontamente nosso Meta Coach, Djorkaeff Alexandre, se disponibilizou para realizar um workshop onde resolveríamos tal questão. Fizemos uma chamada e configuramos o ambiente.
+A equipe estava tendo dificuldades para configurar o ambiente de desenvolvimento para dar início às contribuições, prontamente nosso Meta Coach, Djorkaeff Alexandre, se disponibilizou para realizar um Workshop onde resolveríamos tal questão. Fizemos uma chamada e configuramos o ambiente.
 
-## Planejamento
+## Sprint Planning
 
-| Número da Issue  | Issue | Responsável | Status |
-| -------- | -------- | -------- | ------- |
-| #22556 | [IMPROVE] Quote Padding | Dâmaso Júnio | PR Aberto |
-| #22894 | Paragraph split not supported in picture description on web client | João Victor Bisinotti | Fazendo |
+| Número da Issue  | Issue | Plataforma | Responsável | Status |
+| -------- | -------- | -------- | ------- | ------- |
+| [#22556](https://github.com/RocketChat/Rocket.Chat/issues/22556) | [IMPROVE] Quote Padding | Web | Dâmaso Júnio | [PR Aberto](https://github.com/RocketChat/Rocket.Chat/pull/22872) |
+| [#22894](https://github.com/RocketChat/Rocket.Chat/issues/22894) | Paragraph split not supported in picture description on web client | Web | João Victor Bisinotti | Fazendo |
+| [#22307](https://github.com/RocketChat/Rocket.Chat/issues/22307) | [Bug] Chat avatar not updated immediately in client after it was set | Web | Francisco Heronildo e Nathalia Lorena | Fazendo |
