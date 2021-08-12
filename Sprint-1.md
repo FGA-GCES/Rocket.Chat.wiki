@@ -16,4 +16,5 @@ A equipe no inicio da Sprint estava tendo dificuldades para configurar o ambient
 | [#22602](https://github.com/RocketChat/Rocket.Chat/issues/22602) | Search not list only 'real_name' | Web | Rhuan Carlos Pereira de Queiroz | [PR Aberto](https://github.com/RocketChat/Rocket.Chat/pull/22873) |
 | [#3259](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/3259)| wrong icon for "unread on top" on the sorting bar | Mobile | Marcos Felipe de Almeida Souza | [PR Aberto](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/3325) |
 
+## Review
 
