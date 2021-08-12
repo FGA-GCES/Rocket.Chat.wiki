@@ -16,5 +16,5 @@
 
 ## Review
 
-A equipe no inicio da Sprint teve dificuldades para configurar o ambiente de desenvolvimento para dar início às contribuições, com isso, nosso Meta Coach, Djorkaeff Alexandre, se disponibilizou para realizar um workshop para resolver tal problema. Foi realizada uma vídeo-conferência seguindo os passos da [documentação](https://developer.rocket.chat/guides/developer), porém, nem todos os membros conseguiram subir o ambiente devido a problemas tecnicos, assim, acabamos a sprint com algumas dívida técnica.
+A equipe no inicio da Sprint teve dificuldades para configurar o ambiente de desenvolvimento para dar início às contribuições, com isso, nosso Meta Coach, Djorkaeff Alexandre, se disponibilizou para realizar um workshop para resolver tal problema. Foi realizada uma vídeo-conferência seguindo os passos da [documentação](https://developer.rocket.chat/guides/developer), porém, nem todos os membros conseguiram subir o ambiente devido a problemas tecnicos. Além disso teve membros que tiferam dificuldades com as tecnologias da aplicação, assim, acabamos a sprint com algumas dívida técnica.
 
