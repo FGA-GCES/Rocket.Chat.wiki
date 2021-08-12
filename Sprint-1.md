@@ -14,6 +14,8 @@
 | [#22602](https://github.com/RocketChat/Rocket.Chat/issues/22602) | Search not list only 'real_name' | Web | Rhuan Carlos Pereira de Queiroz | [PR Aberto](https://github.com/RocketChat/Rocket.Chat/pull/22873) |
 | [#3259](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/3259)| wrong icon for "unread on top" on the sorting bar | Mobile | Marcos Felipe de Almeida Souza | [PR Aberto](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/3325) |
 
+---
+
 ## Review
 
 A equipe no inicio da Sprint teve dificuldades para configurar o ambiente de desenvolvimento para dar início às contribuições, com isso, nosso Meta Coach, Djorkaeff Alexandre, se disponibilizou para realizar um workshop para resolver tal problema. Foi realizada uma vídeo-conferência seguindo os passos da [documentação](https://developer.rocket.chat/guides/developer), porém, nem todos os membros conseguiram subir o ambiente devido a problemas tecnicos. Além disso teve membros que tiferam dificuldades com as tecnologias da aplicação, assim, acabamos a sprint com algumas dívida técnica.
