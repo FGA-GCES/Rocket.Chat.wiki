@@ -1,6 +1,6 @@
 ## Gerência de Configuração e Evolução de Software - 2021/1
 
-<div align =center><img src="https://4linux.com.br/consultoria/wp-content/uploads/sites/3/2020/11/Logo_Horizontal_-_Red.png"></img></div>
+<div align=center><img src="https://4linux.com.br/consultoria/wp-content/uploads/sites/3/2020/11/Logo_Horizontal_-_Red.png"></img></div>
 
 ---
 
