@@ -3,8 +3,6 @@
 **Data de início:** 29/07/2021<br>
 **Data de término:** 12/08/2021
 
-A equipe no inicio da Sprint estava tendo dificuldades para configurar o ambiente de desenvolvimento para dar início às contribuições, prontamente nosso Meta Coach, Djorkaeff Alexandre, se disponibilizou para realizar um Workshop onde resolveríamos tal questão. Fizemos uma chamada e tentamos configurar o ambiente, porém, nem todos os membros conseguiram subir o ambiente sem problemas até o momento.
-
 ## Planning
 
 | Número da Issue  | Issue | Plataforma | Responsável | Status |
@@ -17,4 +15,6 @@ A equipe no inicio da Sprint estava tendo dificuldades para configurar o ambient
 | [#3259](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/3259)| wrong icon for "unread on top" on the sorting bar | Mobile | Marcos Felipe de Almeida Souza | [PR Aberto](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/3325) |
 
 ## Review
+
+A equipe no inicio da Sprint teve dificuldades para configurar o ambiente de desenvolvimento para dar início às contribuições, com isso, nosso Meta Coach, Djorkaeff Alexandre, se disponibilizou para realizar um workshop para resolver tal problema. Foi realizada uma vídeo-conferência seguindo os passos da (documentação)[https://developer.rocket.chat/guides/developer], porém, nem todos os membros conseguiram subir o ambiente devido a problemas tecnicos, assim, acabamos a sprint com algumas dívida técnica.
 
