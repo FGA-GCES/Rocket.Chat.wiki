@@ -3,6 +3,8 @@
 **Data de início:** 29/07/2021<br>
 **Data de término:** 12/08/2021
 
+---
+
 ## Planning
 
 | Número da Issue  | Issue | Plataforma | Responsável | Status |
@@ -13,8 +15,6 @@
 | [#22832](https://github.com/RocketChat/Rocket.Chat/issues/22832) | Handling of capital letters in account's email address | Web | Roberto Martins da Nóbrega | Dívida Técnica |
 | [#22602](https://github.com/RocketChat/Rocket.Chat/issues/22602) | Search not list only 'real_name' | Web | Rhuan Carlos Pereira de Queiroz | [PR Aberto](https://github.com/RocketChat/Rocket.Chat/pull/22873) |
 | [#3259](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/3259)| wrong icon for "unread on top" on the sorting bar | Mobile | Marcos Felipe de Almeida Souza | [PR Aberto](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/3325) |
-
----
 
 ## Review
 
