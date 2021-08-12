@@ -1,4 +1,4 @@
-# Rocket Chat - Sprint 1
+# Rocket Chat
 
 **Data de início:** 29/07/2021<br>
 **Data de término:** 12/08/2021
