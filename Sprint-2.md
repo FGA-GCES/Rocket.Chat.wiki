@@ -9,7 +9,7 @@
 
 | Número da Issue  | Issue | Plataforma | Responsável | Status |
 | -------- | -------- | -------- | ------- | ------- |
-| # | | | | |
+| [#1993](https://github.com/RocketChat/docs/issues/1993) | Message formatting doc is incomplete | Docs | Dâmaso Júnio | [PR Aberto](https://github.com/RocketChat/docs/pull/2005) |
 
 
 ## Review
