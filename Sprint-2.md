@@ -14,5 +14,6 @@
 | [#3003](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/3003) | User status should update only after save action | Mobile | Marcos e João |Working |
 | [#3114](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/3114) | the "invite link" does not fit in the field | Mobile | Francisco e Nathalia | [PR Aberto](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/3350) |
 | [#3342](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/3342) | Autocomplete don't clear search query | Mobile | Francisco e Nathalia | Divida Técnica |
+| [#22832](https://github.com/RocketChat/Rocket.Chat/issues/22832) | Handling of capital letters in account's email address | Web | Roberto Martins da Nóbrega | Dívida Técnica |
 
 ## Review
