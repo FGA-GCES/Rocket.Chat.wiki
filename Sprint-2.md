@@ -15,5 +15,6 @@
 | [#3114](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/3114) | the "invite link" does not fit in the field | Mobile | Francisco e Nathalia | [PR Aberto](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/3350) |
 | [#3342](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/3342) | Autocomplete don't clear search query | Mobile | Francisco e Nathalia | Divida Técnica |
 | [#22832](https://github.com/RocketChat/Rocket.Chat/issues/22832) | Handling of capital letters in account's email address | Web | Roberto Martins da Nóbrega | Dívida Técnica |
+| [#22365](https://github.com/RocketChat/Rocket.Chat/issues/22365) | Uploading an image while file upload is disabled | Web | Rhuan Carlos Pereira de Queiroz | Working |
 
 ## Review
