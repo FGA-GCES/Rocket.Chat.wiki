@@ -10,9 +10,13 @@ Essa sprint é destinado a aplicação de técnicas do Clean Code sobre o Rocket
 | Número da Issue  | Issue | Plataforma | Responsável | Status |
 | -------- | -------- | -------- | ------- | ------- |
 | -- | Adding new stories to document and test components | Web | Damaso | [PR ABERTO](https://github.com/RocketChat/Rocket.Chat/pull/23348)|
+| -- | Removing unused comments | Web | Nathalia | Work in progress|
 
 
 ## Review
 
 - Dâmaso:
   Foi desenvolvido um série de testes para componentes, na plataforma Storybook integrada ao Rocket.Chat web, para que fosse possível complementar a documentação de código de produção e também os testes presentes dentro do código. Atentando às técnicas presentes no Capitulo 9 do livro Clean Code.
+
+- Nathalia
+  Foi utilizada a ferramenta Code Climate com intuito de filtrar de maneira mais ágil possíveis problemas no código do Rocket Chat, no entanto, a ferramenta trouxe muitos resultados de sugestão de refatoração com alto índice de complexidade cognitiva, exigindo um tempo maior de entendimento e refatoração. Foi feita também uma navegação livre por vários componentes do código em busca de comentários que não seguem os padrões apresentados no Capítulo 4 do livro Clean Code. 
