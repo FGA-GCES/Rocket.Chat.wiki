@@ -9,7 +9,7 @@ Essa sprint é destinado a aplicação de técnicas do Clean Code sobre o Rocket
 
 | Número da Issue  | Issue | Plataforma | Responsável | Status |
 | -------- | -------- | -------- | ------- | ------- |
-| -- | Adding new stories to document and test components | Web | Damaso | [PR ABERTO](https://github.com/RocketChat/Rocket.Chat/pull/23348)|
+| -- | Adding new stories to document and test components | Web | Damaso | [PR Aberto](https://github.com/RocketChat/Rocket.Chat/pull/23348)|
 | -- | Removing unused comments | Web | Nathalia | [PR Aberto](https://github.com/RocketChat/Rocket.Chat/pull/23409)|
 
 
