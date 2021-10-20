@@ -31,3 +31,4 @@ Roberto Nóbrega       | 14/0065547| Sayuck
 
 * [Rocket.Chat](https://github.com/FGA-GCES/Rocket.Chat)
 * [Rocket.Chat.ReactNative](https://github.com/FGA-GCES/Rocket.Chat.ReactNative)
+* [Rocket.Chat Documentation](https://github.com/FGA-GCES/docs)
