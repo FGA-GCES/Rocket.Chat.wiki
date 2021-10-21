@@ -11,8 +11,8 @@ Foi pedido direcionamentos para o MetaCoach e ele nos disse que seria interessan
 
 | Número da Issue  | Issue | Plataforma | Responsável | Status |
 | -------- | -------- | -------- | ------- | ------- |
-| -- | Transformando arquivos JavaScript em TypeScript | Web | Dâmaso e Rhuan | [PR ABERTO](https://github.com/RocketChat/Rocket.Chat/pull/23525) |
-| | | | | |
+| -- | Transformando arquivos JavaScript em TypeScript | Web | Dâmaso e Rhuan | [PR Aberto](https://github.com/RocketChat/Rocket.Chat/pull/23525) |
+| -- | Transformando arquivos JavaScript em TypeScript | Mobile | Francisco e Nathalia |  [PR Aberto](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/3454) |
 
 
 ## Review
