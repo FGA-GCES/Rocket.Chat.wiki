@@ -14,3 +14,4 @@
 
 
 ## Review
+ Não foi uma Sprint produtiva, alpem de ter ocorrido a perda de alguns membros da equipe
