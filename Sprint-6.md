@@ -16,3 +16,5 @@ Foi pedido direcionamentos para o MetaCoach e ele nos disse que seria interessan
 
 
 ## Review
+
+Na sprint foi realizado a migração de algumas componentes e telas de JavaScript para o TypeScript
