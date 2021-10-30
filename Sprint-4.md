@@ -14,4 +14,4 @@
 
 
 ## Review
- Não foi uma Sprint produtiva, alpem de ter ocorrido a perda de alguns membros da equipe
+ Não foi uma Sprint produtiva devido a complexidade das Issue's, além de ter ocorrido a perda de alguns membros da equipe
