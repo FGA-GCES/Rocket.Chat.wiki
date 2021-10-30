@@ -20,3 +20,6 @@ Essa sprint é destinado a aplicação de técnicas do Clean Code sobre o Rocket
 
 - Nathalia
   Foi utilizada a ferramenta Code Climate com intuito de filtrar de maneira mais ágil possíveis problemas no código do Rocket Chat, no entanto, a ferramenta trouxe muitos resultados de sugestão de refatoração com alto índice de complexidade cognitiva, exigindo um tempo maior de entendimento e refatoração. Foi feita também uma navegação livre por vários componentes do código em busca de comentários que não seguem os padrões apresentados no Capítulo 4 do livro Clean Code. 
+
+- Rhuan: 
+  Trabalhou em identificar e remover duplicatas de código de uma seção do backend do Rocket Chat, mas não chegou a abrir PR apenas issue: [#23407](https://github.com/RocketChat/Rocket.Chat/issues/23407)
