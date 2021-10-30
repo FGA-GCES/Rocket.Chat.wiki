@@ -17,4 +17,6 @@ Foi pedido direcionamentos para o MetaCoach e ele nos disse que seria interessan
 
 ## Review
 
-Na sprint foi realizado a migração de algumas componentes e telas de JavaScript para o TypeScript
+Na sprint foi realizado a migração de algumas componentes e telas de JavaScript para o TypeScript.
+
+Damaso e Rhuan liberaram a issue [#23114](https://github.com/RocketChat/Rocket.Chat/issues/23114) devido a complexidade, e a ausência de progresso em seu andamento
