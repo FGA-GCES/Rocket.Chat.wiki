@@ -12,7 +12,7 @@ Foi pedido direcionamentos para o MetaCoach e ele nos disse que seria interessan
 | Número da Issue  | Issue | Plataforma | Responsável | Status |
 | -------- | -------- | -------- | ------- | ------- |
 | -- | [IMPROVE] Parse JS files to TSX extension | Web | Dâmaso e Rhuan | [PR Aberto](https://github.com/RocketChat/Rocket.Chat/pull/23525) |
-| -- | Chore: Migrate UserPreferencesView to Typescript | Mobile | Francisco e Nathalia |  [PR Aberto](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/3454) |
+| -- | Chore: Migrate UserPreferencesView to Typescript | Mobile | Francisco e Nathalia |  [PR Aceito](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/3477) |
 
 
 ## Review
