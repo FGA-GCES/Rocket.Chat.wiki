@@ -2,6 +2,8 @@
 | :--------: | :----: | :-----------------------: | :---------------------------: |
 | 05/06/2022 |  1.0   | Criação da documentação | [Cauê Mateus](https://github.com/caue96) |
 
+Voltar para [Home 2022](https://github.com/FGA-GCES/Rocket.Chat/wiki/Home-2022).
+
 # Sprint 1
 Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Sprint 1](2022-1-Sprint-1).
 
