@@ -4,9 +4,9 @@
 
 ---
 
-- [Semestre 2022/1](https://github.com/FGA-GCES/rasa/wiki/Home-2022)
+- [Semestre 2022/1](https://github.com/FGA-GCES/Rocket.Chat/wiki/Home-2022)
     - [Resumo das Sprints](2022-1-Resumo-das-sprints)
-- [Semestre 2021/1](https://github.com/FGA-GCES/rasa/wiki/Home-2021)
+- [Semestre 2021/1](https://github.com/FGA-GCES/Rocket.Chat/wiki/Home-2021)
 
 ### Página Oficial:
 
