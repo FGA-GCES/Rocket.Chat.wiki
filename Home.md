@@ -1,20 +1,12 @@
-## Gerência de Configuração e Evolução de Software - 2021/1
+## Gerência de Configuração e Evolução de Software
 
 <div align=center><img src="https://4linux.com.br/consultoria/wp-content/uploads/sites/3/2020/11/Logo_Horizontal_-_Red.png"></img></div>
 
 ---
 
-## Integrantes
-
-Nome                  | Matrícula | Usuário Github
-----------------------|-----------|--------------------
-Dâmaso Junio          | 17/0031438| juniopereirab 
-Francisco Heronildo   | 16/0006210| FranciscoHeronildo
-Nathalia Lorena       | 14/0156909| Natilorens
-Rhuan Carlos          | 18/0054848| rhuancpq
-
----
-#### Meta Coach: <i>Djorkaeff Alexandre</i>
+- [Semestre 2022/1](https://github.com/FGA-GCES/rasa/wiki/Home-2022)
+    - [Resumo das Sprints](2022-1-Resumo-das-sprints)
+- [Semestre 2021/1](https://github.com/FGA-GCES/rasa/wiki/Home-2021)
 
 ### Página Oficial:
 
