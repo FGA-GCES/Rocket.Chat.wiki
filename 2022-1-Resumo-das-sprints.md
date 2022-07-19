@@ -19,7 +19,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Spr
 | [Eduardo](https://github.com/oEduardoAfonso) | [Fix Documentation: Typos in the documentation](https://github.com/RocketChat/docs/pull/2063) | [2063](https://github.com/RocketChat/docs/pull/2063) | Sim | 1 | 0 |
 | [Guilherme](https://github.com/guilhermedfs) | [iOS notifications, but no badge count](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4299) | - | Não | 0 | 0 |
 | [Caio](https://github.com/linktocaio) | [Prune Messages doesn't delete thumbnail files](https://github.com/RocketChat/Rocket.Chat/issues/26287) | - | Não | 1 | 0 |
-| [Eduardo](https://github.com/oEduardoAfonso) e [Rafael](https://github.com/RcleydsonR) | [Fix documentation: typos in app guides](https://github.com/RocketChat/docs/pull/2062) | [2062](https://github.com/RocketChat/docs/pull/2062) | Sim | 1 | 1 |
+| [Rafael](https://github.com/RcleydsonR) | [Fix documentation: typos in app guides](https://github.com/RocketChat/docs/pull/2062) | [2062](https://github.com/RocketChat/docs/pull/2062) | Sim | 1 | 0 |
 
 # Sprint 3
 Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Sprint 3](2022-1-Sprint-3).
