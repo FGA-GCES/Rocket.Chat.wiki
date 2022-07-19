@@ -16,10 +16,10 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Spr
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| ```NomeDoParticipante``` e ```NomeDoParticipante2``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante```: X<br/>```NomeDoParticipante2```: Y | Z |
-| ```NomeDoParticipante3``` e ```NomeDoParticipante4``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante3```: X<br/>```NomeDoParticipante4```: Y | Z |
-| ```NomeDoParticipante``` e ```NomeDoParticipante5``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante```: X<br/>```NomeDoParticipante5```: Y | Z |
-| ```NomeDoParticipante6``` e ```NomeDoParticipante7``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante6```: X<br/>```NomeDoParticipante7```: Y | Z |
+| [Eduardo](https://github.com/oEduardoAfonso) | [Fix Documentation: Typos in the documentation](https://github.com/RocketChat/docs/pull/2063) | [2063](https://github.com/RocketChat/docs/pull/2063) | Sim | 1 | 0 |
+| [Guilherme](https://github.com/guilhermedfs) | [iOS notifications, but no badge count](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4299) | - | Não | 0 | 0 |
+| [Caio](https://github.com/linktocaio) | [Prune Messages doesn't delete thumbnail files](https://github.com/RocketChat/Rocket.Chat/issues/26287) | - | Não | 1 | 0 |
+| [Eduardo](https://github.com/oEduardoAfonso) e [Rafael](https://github.com/RcleydsonR) | [Fix documentation: typos in app guides](https://github.com/RocketChat/docs/pull/2062) | [2062](https://github.com/RocketChat/docs/pull/2062) | Sim | 1 | 1 |
 
 # Sprint 3
 Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Sprint 3](2022-1-Sprint-3).
