@@ -28,9 +28,9 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Spr
 |--|--|--|--|--|--|
 | [Eduardo](https://github.com/oEduardoAfonso) e [Rafael](https://github.com/RcleydsonR) | - | [Convert AutoCompleteAgent to TS](https://github.com/RocketChat/Rocket.Chat/pull/26370) | Não | 0 | 1 |
 | Guilherme e Liverson |- | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2068) | Sim | 0 | 1 |
-| João Gabriel e Lorrayne | - | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2069) | - | 0 | 2 |
-| João Gabriel e Lorrayne | - | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2066) | - | 0 | 1 |
-| Caio e Cauê | - | [Fix messages: portuguese typos in the messages](https://github.com/RocketChat/Rocket.Chat/pull/26403/) | - | 0 | 1 |
+| João Gabriel e Lorrayne | - | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2069) | Não | 0 | 2 |
+| João Gabriel e Lorrayne | - | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2066) | Não | 0 | 1 |
+| Caio e Cauê | - | [Fix messages: portuguese typos in the messages](https://github.com/RocketChat/Rocket.Chat/pull/26403/) | Não | 0 | 1 |
 
 
 # Sprint 4
