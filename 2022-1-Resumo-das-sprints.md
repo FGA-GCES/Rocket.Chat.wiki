@@ -26,10 +26,12 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Spr
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| [Eduardo](https://github.com/oEduardoAfonso) e [Rafael](https://github.com/RcleydsonR) |[Convert AutoCompleteAgent to TS](https://github.com/RocketChat/Rocket.Chat/pull/26370) | [26370](https://github.com/RocketChat/Rocket.Chat/pull/26370) | Não | - | 1 |
-| ```NomeDoParticipante3``` e ```NomeDoParticipante4``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante3```: X<br/>```NomeDoParticipante4```: Y | Z |
-| ```NomeDoParticipante``` e ```NomeDoParticipante5``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante```: X<br/>```NomeDoParticipante5```: Y | Z |
-| ```NomeDoParticipante6``` e ```NomeDoParticipante7``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante6```: X<br/>```NomeDoParticipante7```: Y | Z |
+| [Eduardo](https://github.com/oEduardoAfonso) e [Rafael](https://github.com/RcleydsonR) | - | [Convert AutoCompleteAgent to TS](https://github.com/RocketChat/Rocket.Chat/pull/26370) | Não | 0 | 1 |
+| Guilherme e Liverson |- | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2068) | Sim | 0 | 1 |
+| João Gabriel e Lorrayne | - | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2069) | - | 0 | 2 |
+| João Gabriel e Lorrayne | - | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2066) | - | 0 | 1 |
+| Caio e Cauê | - | [Fix messages: portuguese typos in the messages](https://github.com/RocketChat/Rocket.Chat/pull/26403/) | - | 0 | 1 |
+
 
 # Sprint 4
 Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Sprint 4](2022-1-Sprint-4).
