@@ -26,7 +26,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Spr
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| ```NomeDoParticipante``` e ```NomeDoParticipante2``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante```: X<br/>```NomeDoParticipante2```: Y | Z |
+| [Eduardo](https://github.com/oEduardoAfonso) e [Rafael](https://github.com/RcleydsonR) |[Convert AutoCompleteAgent to TS](https://github.com/RocketChat/Rocket.Chat/pull/26370) | [26370](https://github.com/RocketChat/Rocket.Chat/pull/26370) | Não | - | 1 |
 | ```NomeDoParticipante3``` e ```NomeDoParticipante4``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante3```: X<br/>```NomeDoParticipante4```: Y | Z |
 | ```NomeDoParticipante``` e ```NomeDoParticipante5``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante```: X<br/>```NomeDoParticipante5```: Y | Z |
 | ```NomeDoParticipante6``` e ```NomeDoParticipante7``` |[```LinkParaIssue```](link para issue) | [```LinkParaOPR```]() | - | ```NomeDoParticipante6```: X<br/>```NomeDoParticipante7```: Y | Z |
