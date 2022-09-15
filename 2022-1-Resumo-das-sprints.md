@@ -28,8 +28,8 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Spr
 |--|--|--|--|--|--|
 | [Eduardo](https://github.com/oEduardoAfonso) e [Rafael](https://github.com/RcleydsonR) | - | [Convert AutoCompleteAgent to TS](https://github.com/RocketChat/Rocket.Chat/pull/26370) | Não | 0 | 1 |
 | Guilherme e Liverson |- | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2068) | Sim | 0 | 1 |
-| João Gabriel e Lorrayne | - | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2069) | Não | 0 | 2 |
-| João Gabriel e Lorrayne | - | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2066) | Não | 0 | 1 |
+| [João Gabriel](https://github.com/JongaMatos) e [Lorrayne](https://github.com/LorrayneCardozo) | - | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2069) | Não | 0 | 2 |
+| [João Gabriel](https://github.com/JongaMatos) e [Lorrayne](https://github.com/LorrayneCardozo) | - | [Fix documentation: typos in the documentation](https://github.com/RocketChat/docs/pull/2066) | Não | 0 | 1 |
 | Caio e Cauê | - | [Fix messages: portuguese typos in the messages](https://github.com/RocketChat/Rocket.Chat/pull/26403/) | Não | 0 | 1 |
 
 
@@ -39,5 +39,5 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Spr
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
 | [Eduardo](https://github.com/oEduardoAfonso) e [Rafael](https://github.com/RcleydsonR) | - | [Chore: Refactor AutoCompleteDepartment to Typescript](https://github.com/RocketChat/Rocket.Chat/pull/26565) | Não | 0 | 1 |```NomeDoParticipante```: X<br/>```NomeDoParticipante2```: Y | Z |
-| João Gabriel e Lorrayne  | - | [Fix documentation](https://github.com/RocketChat/docs/pull/2074) | Não | Lorrayne: 1 | 0 |
+| [João Gabriel](https://github.com/JongaMatos) e [Lorrayne](https://github.com/LorrayneCardozo)  | - | [Fix documentation](https://github.com/RocketChat/docs/pull/2074) | Não | Lorrayne: 1 | 0 |
 | [Guilherme](https://github.com/guilhermedfs) e [Liverson](https://github.com/liversonp) | - | [Chore: Refactor CustomEmoji to Typescript #4447](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4447) | Não | 0 | 1 |
