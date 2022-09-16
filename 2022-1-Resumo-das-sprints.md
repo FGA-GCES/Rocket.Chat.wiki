@@ -41,3 +41,6 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [Spr
 | [Eduardo](https://github.com/oEduardoAfonso) e [Rafael](https://github.com/RcleydsonR) | - | [Chore: Refactor AutoCompleteDepartment to Typescript](https://github.com/RocketChat/Rocket.Chat/pull/26565) | Não | 0 | 1 |```NomeDoParticipante```: X<br/>```NomeDoParticipante2```: Y | Z |
 | [João Gabriel](https://github.com/JongaMatos) e [Lorrayne](https://github.com/LorrayneCardozo)  | - | [Fix documentation](https://github.com/RocketChat/docs/pull/2074) | Sim | Lorrayne: 1 | 0 |
 | [Guilherme](https://github.com/guilhermedfs) e [Liverson](https://github.com/liversonp) | - | [Chore: Refactor CustomEmoji to Typescript #4447](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4447) | Não | 0 | 1 |
+
+# Apresentação Final
+[Link da apresentação](https://www.youtube.com/watch?v=1wxE8L2Tdo4)
