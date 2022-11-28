@@ -3,7 +3,7 @@
 <div align=center><img src="https://4linux.com.br/consultoria/wp-content/uploads/sites/3/2020/11/Logo_Horizontal_-_Red.png"></img></div>
 
 ---
-- [Semestre 2022/1](https://github.com/FGA-GCES/Rocket.Chat/wiki/Home-2022-2)
+- [Semestre 2022/2](https://github.com/FGA-GCES/Rocket.Chat/wiki/Home-2022-2)
     - [Resumo das Sprints](2022-2-Resumo-das-sprints)
 - [Semestre 2022/1](https://github.com/FGA-GCES/Rocket.Chat/wiki/Home-2022)
     - [Resumo das Sprints](2022-1-Resumo-das-sprints)
