@@ -44,6 +44,6 @@ Mais detalhes sobre a sprint podem ser encontrados na página [Sprint 3](2022-2-
 | Pareamento | Descrição/Issue | PR | Foi "merjado"? |
 |--|--|--|--|
 | Pareamento 1 | \[FIX] PT-br home translation | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27772) |  Não |
-| Pareamento 4 | \[FIX] Fixed variables not being translated as expected sometimes | [PR Par 3](https://github.com/RocketChat/Rocket.Chat/pull/27771)| Não |
+| Pareamento 4 | \[FIX] Fixed variables not being translated as expected sometimes | [PR Par 4](https://github.com/RocketChat/Rocket.Chat/pull/27771)| Não |
 | Pareamento 3 (Vinicius Edwardo Pereira) | [Add Skeleton and background to Avatar](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4809)  | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4820) | Não |
 | Pareamento 3 (Mateus Brandao) | [Apply "Sentence case" to titles and actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4811)  | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4812) | Não |
