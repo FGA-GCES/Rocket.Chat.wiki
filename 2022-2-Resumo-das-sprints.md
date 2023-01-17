@@ -31,8 +31,19 @@ Mais detalhes sobre a sprint podem ser encontrados na página [Sprint 2](2022-2-
 
 | Pareamento | Descrição/Issue | PR | Foi "merjado"? |
 |--|--|--|--|
-| Pareamento 1 | UserTable.js convertion to TSX | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27534) |  Não |
-| Pareamento 2 | [Add information manage node version in WSL setup ](https://github.com/RocketChat/developer-docs/issues/141) | [PR Par 2](https://github.com/RocketChat/developer-docs/pull/142) | Não |
+| Pareamento 1 | UserTable.js convertion to TSX | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27534) |  Sim |
+| Pareamento 2 | [Add information manage node version in WSL setup ](https://github.com/RocketChat/developer-docs/issues/141) | [PR Par 2](https://github.com/RocketChat/developer-docs/pull/142) | Sim |
 | Pareamento 3 | [Member list is not updated immediately when a user is added to a channel ](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4644) | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4719)| Não |
 | Pareamento 4 | [[BUG] - Save button does not stay disabled in Notification Preferences for no change](https://github.com/RocketChat/Rocket.Chat/issues/27512)  | [PR Par 4](https://github.com/RocketChat/Rocket.Chat/pull/27548) | Não |
 
+# Sprint 3
+Mais detalhes sobre a sprint podem ser encontrados na página [Sprint 3](2022-2-Sprint-3).
+
+>  Observação: As issues não necessáriamente estavam relacionadas a issues propostas pela organização do Rocket Chat 
+
+| Pareamento | Descrição/Issue | PR | Foi "merjado"? |
+|--|--|--|--|
+| Pareamento 1 | \[FIX] PT-br home translation | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27772) |  Não |
+| Pareamento 4 | \[FIX] Fixed variables not being translated as expected sometimes | [PR Par 3](https://github.com/RocketChat/Rocket.Chat/pull/27771)| Não |
+| Pareamento 3 (Vinicius Edwardo Pereira) | [Add Skeleton and background to Avatar](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4809)  | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4820) | Não |
+| Pareamento 3 (Mateus Brandao) | [Apply "Sentence case" to titles and actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4811)  | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4812) | Não |
