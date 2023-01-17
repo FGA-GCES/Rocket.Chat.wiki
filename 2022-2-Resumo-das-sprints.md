@@ -44,6 +44,14 @@ Mais detalhes sobre a sprint podem ser encontrados na página [Sprint 3](2022-2-
 | Pareamento | Descrição/Issue | PR | Foi "merjado"? |
 |--|--|--|--|
 | Pareamento 1 | \[FIX] PT-br home translation | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27772) |  Não |
-| Pareamento 4 | \[FIX] Fixed variables not being translated as expected sometimes | [PR Par 4](https://github.com/RocketChat/Rocket.Chat/pull/27771)| Não |
+| Pareamento 1 | Convert ChannelsTable on Directory to TS | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27773) |  Não |
+| Pareamento 2 | Added default option for New Room Notification  | [PR Par 2](https://github.com/RocketChat/Rocket.Chat/pull/27775) |  Não |
+| Pareamento 2 |Adding templates folder (issues, builds and tests) to the summary.  | [PR Par 2](https://github.com/RocketChat/developer-docs/pull/150) |  Não |
 | Pareamento 3 (Vinicius Edwardo Pereira) | [Add Skeleton and background to Avatar](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4809)  | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4820) | Não |
 | Pareamento 3 (Mateus Brandao) | [Apply "Sentence case" to titles and actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4811)  | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4812) | Não |
+| Pareamento 4 | \[FIX] Fixed variables not being translated as expected sometimes | [PR Par 4](https://github.com/RocketChat/Rocket.Chat/pull/27771)| Não |
+
+## Extra
+O pareamento 4 abriu uma issue relacionada ao scroll das páginas de chats de texto ao alternar entre canais
+
+[Issue Pareamento 4](https://github.com/RocketChat/Rocket.Chat/issues/27774)
