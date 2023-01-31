@@ -2,6 +2,8 @@
 | :--------: | :----: | :-----------------------: | :---------------------------: |
 | 29/11/2022 |  1.0   | Criação da documentação | [Arthur Matos](https://github.com/Arthur-Gaudium) |
 | 14/11/2022 |  2.0   | Inserção da Sprint 2 | [Arthur Matos](https://github.com/Arthur-Gaudium) |
+| 16/01/2023 |  3.0   | Inserção da Sprint 3 | [Arthur Matos](https://github.com/Arthur-Gaudium) |
+| 31/01/2023 |  4.0   | Inserção da Sprint 4 | [Arthur Matos](https://github.com/Arthur-Gaudium) |
 
 Voltar para [Home 2022/2](https://github.com/FGA-GCES/Rocket.Chat/wiki/Home-2022-2).
 
@@ -39,14 +41,14 @@ Mais detalhes sobre a sprint podem ser encontrados na página [Sprint 2](2022-2-
 # Sprint 3
 Mais detalhes sobre a sprint podem ser encontrados na página [Sprint 3](2022-2-Sprint-3).
 
->  Observação: As issues não necessáriamente estavam relacionadas a issues propostas pela organização do Rocket Chat 
+>  Observação: As issues não necessáriamente estavam relacionadas a issues propostas pela organização do Rocket Chat
 
 | Pareamento | Descrição/Issue | PR | Foi "merjado"? |
 |--|--|--|--|
 | Pareamento 1 | \[FIX] PT-br home translation | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27772) |  Não |
-| Pareamento 1 | Convert ChannelsTable on Directory to TS | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27773) |  Não |
+| Pareamento 1 | Convert ChannelsTable on Directory to TS | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27773) |  Fechado, por resolução de terceiros |
 | Pareamento 2 | Added default option for New Room Notification  | [PR Par 2](https://github.com/RocketChat/Rocket.Chat/pull/27775) |  Não |
-| Pareamento 2 |Adding templates folder (issues, builds and tests) to the summary.  | [PR Par 2](https://github.com/RocketChat/developer-docs/pull/150) |  Não |
+| Pareamento 2 | Adding templates folder (issues, builds and tests) to the summary.  | [PR Par 2](https://github.com/RocketChat/developer-docs/pull/150) |  Sim |
 | Pareamento 3 (Vinicius Edwardo Pereira) | [Add Skeleton and background to Avatar](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4809)  | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4820) | Não |
 | Pareamento 3 (Mateus Brandao) | [Apply "Sentence case" to titles and actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/4811)  | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4812) | Não |
 | Pareamento 4 | \[FIX] Fixed variables not being translated as expected sometimes | [PR Par 4](https://github.com/RocketChat/Rocket.Chat/pull/27771)| Não |
@@ -55,3 +57,18 @@ Mais detalhes sobre a sprint podem ser encontrados na página [Sprint 3](2022-2-
 O pareamento 4 abriu uma issue relacionada ao scroll das páginas de chats de texto ao alternar entre canais
 
 [Issue Pareamento 4](https://github.com/RocketChat/Rocket.Chat/issues/27774)
+
+
+# Sprint 4
+Mais detalhes sobre a sprint podem ser encontrados na página [Sprint 4](2022-2-Sprint-4).
+
+>  Observação: As issues não necessáriamente estavam relacionadas a issues propostas pela organização do Rocket Chat
+
+| Pareamento | Descrição/Issue | PR | Foi "merjado"? |
+|--|--|--|--|
+| Pareamento 1 | \[FIX] PTBR admin settings translation | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27897)  |  Não |
+| Pareamento 1 | \[FIX] spanish home translation | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27898) |  Não |
+| Pareamento 1 | \[FIX] Portuguese home translation  | [PR Par 1](https://github.com/RocketChat/Rocket.Chat/pull/27899) |  Não |
+| Pareamento 2 | Adição de recurso/funcionalidade de pré-visualização de links colados no chat | [PR Par 2](https://github.com/RocketChat/Rocket.Chat/pull/27900) |  Não |
+| Pareamento 3 | Removendo enums não utilizados mais no projeto dos Jsons de tradução | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4873) |  Não |
+| Pareamento 4 | \[IMPROVE] de-AT and de-IN Translations | [PR Par 4](https://github.com/RocketChat/Rocket.Chat/pull/27906) |  Não |
