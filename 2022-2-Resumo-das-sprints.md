@@ -72,3 +72,4 @@ Mais detalhes sobre a sprint podem ser encontrados na página [Sprint 4](2022-2-
 | Pareamento 2 | Adição de recurso/funcionalidade de pré-visualização de links colados no chat | [PR Par 2](https://github.com/RocketChat/Rocket.Chat/pull/27900) |  Não |
 | Pareamento 3 | Removendo enums não utilizados mais no projeto dos Jsons de tradução | [PR Par 3](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/4873) |  Não |
 | Pareamento 4 | \[IMPROVE] de-AT and de-IN Translations | [PR Par 4](https://github.com/RocketChat/Rocket.Chat/pull/27906) |  Não |
+| Pareamento 4 | \[IMPROVE] Galician onboarding translation | [PR Par 4](https://github.com/RocketChat/Rocket.Chat/pull/27908) |  Não |
